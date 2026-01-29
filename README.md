@@ -8,31 +8,20 @@ Here I experiment with core Python concepts, best practices, and exercises aimed
 
 ## 📌 Repository Goal
 
-* Reinforce Python fundamentals
-* Practice logic and problem-solving
-* Apply Object-Oriented Programming (OOP)
-* Become familiar with development tools and version control
-* Document my learning progress
+* xxxxx
 
 ---
 
 ## 🧠 Topics Covered
 
-* Variables and data types
-* Lists, tuples, and dictionaries
-* Conditionals and loops
-* Functions and modules
-* Object-Oriented Programming (OOP)
-* Basic error handling
-* Introduction to libraries such as **NumPy** and **Pandas**
+* xxxx
 
 ---
 
 ## 🛠️ Technologies Used
 
 * **Python 3**
-* Git & GitHub
-* Code editor (VS Code)
+* xxxx
 
 ---
 
@@ -43,4 +32,5 @@ Here I experiment with core Python concepts, best practices, and exercises aimed
    ```bash
    git clone h
    ```
+
 
